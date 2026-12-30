@@ -1244,8 +1244,8 @@ int save_as_binary_image (int st_id) {
 /** Pushes raw image blocks into an initially empty SetTrie object and finally creates it already populated with the binary image.
 
 	\param st_id	The st_id returned by a previous new_settrie() call. The object must be empty (never inserted).
-	\param p_block	If non-empty, a block in the right order making a binary image obtained for a previous save_as_binary_image() call.
-					If empty, an order to .load() the SetTrie object and destroyed the previously stored blocks.
+	\param p_block	If non-empty, a block in the right order making a binary image obtained from a previous save_as_binary_image() call.
+					If empty, an order to .load() the SetTrie object and destroy the previously stored blocks.
 
 	\return			True on success.
 */
@@ -1303,7 +1303,7 @@ bool push_binary_image_block (int st_id, char *p_block) {
 }
 
 
-/** Return the number of unread binary images blocks in an iterator returned by a save_as_binary_image() call.
+/** Return the number of unread binary image blocks in an iterator returned by a save_as_binary_image() call.
 
 	\param image_id	The image_id returned by a previous save_as_binary_image() call.
 
@@ -1320,11 +1320,11 @@ int binary_image_size (int image_id) {
 }
 
 
-/** Return the first unread binary images block in an iterator returned by a save_as_binary_image() call.
+/** Return the first unread binary image block in an iterator returned by a save_as_binary_image() call.
 
 	\param image_id	The image_id returned by a previous save_as_binary_image() call.
 
-	\return			The the binary image block serialized as base64 or an empty string on failure.
+	\return			The binary image block serialized as base64 or an empty string on failure.
 */
 char *binary_image_next (int image_id) {
 

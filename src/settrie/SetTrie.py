@@ -135,7 +135,7 @@ class SetTrie:
         >>>     for e in st.elements:
         >>>         print('  ', e)
         >>>
-        >>> # Store as a pickle file file
+        >>> # Store as a pickle file
         >>> import pickle
         >>> with open('my_settrie.pickle', 'wb') as f:
         >>>     pickle.dump(stt, f)
@@ -202,7 +202,7 @@ class SetTrie:
 
         Args:
             set: Set to add
-            id: String representing the ID for the test
+            id: String representing the ID for the set
         """
         self.int_ids = None
         insert(self.st_id, str(set), id)
@@ -232,7 +232,7 @@ class SetTrie:
         """ Find all the subsets for a given set.
 
         Args:
-            set (set): set for which we want to find all the supersets
+            set (set): set for which we want to find all the subsets
 
         Returns:
             Iterator object with the IDs of the matching subsets.
@@ -303,7 +303,7 @@ class SetTrie:
             (list): The binary_image containing the state of the SetTrie. There is
                 not much you can do with it except serializing it as a Python
                 (e.g., pickle) object and loading it into another SetTrie object.
-                Pass it to the constructor to create an initialized object,
+                Pass it to the constructor to create an initialized object.
         """
         bi_idx = save_as_binary_image(self.st_id)
         if bi_idx == 0:

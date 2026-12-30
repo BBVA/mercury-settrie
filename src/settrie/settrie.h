@@ -59,7 +59,7 @@ struct SetNode {
 
 typedef std::vector<SetNode>		BinaryTree;
 
-// This structure is 64encoded to 8K (3 input bytes == 24 bit -> 4 output chars == 24 bit). Therefore, its size is 6K.
+// This structure is base64-encoded to 8K (3 input bytes == 24 bit -> 4 output chars == 24 bit). Therefore, its size is 6K.
 struct ImageBlock {
 	int size, block_num;
 

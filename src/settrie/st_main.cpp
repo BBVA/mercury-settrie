@@ -65,7 +65,7 @@ int main(int argc, char* argv[]) {
 		while (std::getline(ss, elem, ' '))
 			str.push_back(elem);
 
-		std:string key = ST.find(str);
+		std::string key = ST.find(str);
 
 		if (strcmp(fn, key.c_str()) != 0)
 			printf("Failed: %s -- %s\n", fn, key.c_str());
