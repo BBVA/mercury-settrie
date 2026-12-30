@@ -31,12 +31,12 @@ auto-complete applications.
 Settrie is a C++ implementation with a Python interface. It is single threaded and can seamlessly operate over really large collections
 of sets. Note that the main structure is a tree and a tree node is exactly 20 bytes, a billion nodes is 20 Gb, of course plus some
 structures to store identifiers, etc. Note that the tree is compressing the documents by sharing the common parts and documents are already
-compressed by considering them a set of words. An of-the-shelf computer can store in RAM a representation of terabytes of documents and
+compressed by considering them a set of words. An off-the-shelf computer can store in RAM a representation of terabytes of documents and
 query result in much less than typing speed.
 
 ### How does this implementation compare to other Python implementations?
 
-It is about 200 times faster and 20 times more memory efficient that a pure Python implementation.
+It is about 200 times faster and 20 times more memory efficient than a pure Python implementation.
 
 ## Try it without any installation in Google Colab
 
@@ -96,7 +96,7 @@ for st in stt:
     for e in st.elements:
         print('  ', e)
 
-# Store as a pickle file file
+# Store as a pickle file
 import pickle
 with open('my_settrie.pickle', 'wb') as f:
     pickle.dump(stt, f)

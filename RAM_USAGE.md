@@ -10,9 +10,9 @@ This document explains technical details about the RAM usage. It was created to 
 
 ## settrie RAM usage
 
-In general, the RAM usage of settrie should only be limited by available RAM. The "Pythonization" of the C++ data storage if done
-byt the `image_put()`/`image_get()` methods which can handle any number of `ImageBlock` records. Despite `ImageBlock` being fixed size,
-that is not a limitation. The copy of the memory C++ buffers in Pytyhon becomes a list of strings, each string being a base64 encoded
+In general, the RAM usage of settrie should only be limited by available RAM. The "Pythonization" of the C++ data storage is done
+by the `image_put()`/`image_get()` methods which can handle any number of `ImageBlock` records. Despite `ImageBlock` being fixed size,
+that is not a limitation. The copy of the memory C++ buffers in Python becomes a list of strings, each string being a base64 encoded
 `ImageBlock`.
 
 Nevertheless, before version 1.5.0 there were some choices in the C++ code that imposed limits the authors considered reasonable to keep
@@ -26,5 +26,5 @@ Version 1.5.1 introduced a new way to return iterators. This fixes the above men
 
 ## Known limitations
 
-There are none known limitations. Memory allocation should only be limited by the available RAM. If you find any issues, please open
+There are no known limitations. Memory allocation should only be limited by the available RAM. If you find any issues, please open
 an issue in: https://github.com/BBVA/mercury-settrie/issues
